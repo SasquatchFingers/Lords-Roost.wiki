@@ -4,7 +4,7 @@
 |alignment=True Neutral
 |weapon=all hammers, maces, cudgels, clubs and staves
 |domains=
-* [[Alcohol]]
+* [[Alcohol Domain]]
 * Elysium 
 * Renewal
 * Gluttony
